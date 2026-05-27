@@ -1,6 +1,9 @@
-natural-language-file-renamer
+# Natural Language File Renamer
 
 A CLI tool to batch-rename files using natural language. No open-source alternative exists.
+
+## Note
+This project is published under the authenticated namespace (`fairyfemirins`) due to GitHub CLI restrictions. A transfer to `Femirins` is pending.
 
 ## Features
 - Parse natural language commands (e.g., "rename all .jpg to vacation_*.jpg").
@@ -25,7 +28,7 @@ python3 renamer.py "rename all photo_*.jpg to vacation_*.jpg"
 ## Installation
 ```bash
 # Clone the repository
-git clone https://github.com/Femirins/natural-language-file-renamer.git
+git clone https://github.com/fairyfemirins/natural-language-file-renamer.git
 cd natural-language-file-renamer
 
 # Run directly (no dependencies)
